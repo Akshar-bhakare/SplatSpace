@@ -1,0 +1,21 @@
+# Python / Backend
+backend/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+storage/
+*.db
+*.db-wal
+*.db-shm
+.secret_key
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+supersplat/node_modules/
+supersplat/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
