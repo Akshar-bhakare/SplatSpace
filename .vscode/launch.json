@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Start SplatSpace Backend",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": ".\\.venv\\Scripts\\uvicorn.exe app.main:app --host 0.0.0.0 --port 8000 --reload",
+      "cwd": "${workspaceFolder}/backend"
+    },
+    {
+      "name": "Start SplatSpace Frontend",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm run dev",
+      "cwd": "${workspaceFolder}/frontend"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Start SplatSpace (Backend + Frontend)",
+      "configurations": [
+        "Start SplatSpace Backend",
+        "Start SplatSpace Frontend"
+      ],
+      "stopAll": true
+    }
+  ]
+}
